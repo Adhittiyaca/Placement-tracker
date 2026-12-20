@@ -1,4 +1,4 @@
-const BASE = '/api/applications';
+const BASE = `${import.meta.env.VITE_API_URL || ''}/api/applications`;;
 
 async function request(url, options) {
   const res = await fetch(url, { headers: { 'Content-Type': 'application/json' }, ...options });
