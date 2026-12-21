@@ -61,7 +61,7 @@ client/src
 Prerequisites: Node.js 18+ and a MongoDB database (local MongoDB or a free MongoDB Atlas cluster).
 
 ```bash
-git clone https://github.com/<your-username>/placement-tracker.git
+git clone https://github.com/Adhittiyaca/placement-tracker.git
 cd placement-tracker
 npm run install:all
 ```
