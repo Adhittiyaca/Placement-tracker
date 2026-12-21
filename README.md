@@ -83,6 +83,10 @@ npm run client   # app on http://localhost:5173
 npm test
 ```
 The tests cover create, validation errors, filtering, search, sorting by deadline, update, delete, invalid and missing ids, and stats.
+## Screenshots
+![Home](docs/home.png)
+![Add application form](docs/form.png)
+![Sorted by deadline](docs/sorted.png)
 
 ## Known Limitations
 - No authentication (single-user app)
