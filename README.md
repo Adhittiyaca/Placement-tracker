@@ -2,7 +2,8 @@
 
 A full-stack web app that helps students track internship and job applications from "Applied" to "Offer", with deadline warnings.
 
-**Live demo:**https://placement-tracker-steel-five.vercel.app/
+**Live demo:** https://placement-tracker-steel-five.vercel.app
+**API health check:** https://placement-tracker-tn4r.onrender.com/api/health
 
 ## The Problem
 During placement season a student applies to 20-50 companies. Details end up scattered across emails, chats and spreadsheets. Students then miss assessment deadlines, forget which role they applied for, and cannot see where they stand overall.
